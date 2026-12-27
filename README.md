@@ -1,13 +1,13 @@
 # EY + DSCI Cyber Security Hackathon
 
 ## Programme
-BIT Open Hiring Challenges
+Open Hiring Challenges
 
 ## Domain
 Cyber Security
 
 ## Week 1 Goal
-Create a project log and record baseline results.
+Create a cybersecurity project log, understand fundamental cybersecurity concepts, and record baseline results.
 
 ## Learning Objectives
 - Understand cybersecurity fundamentals.
@@ -15,41 +15,80 @@ Create a project log and record baseline results.
 - Understand files and directories.
 - Practise basic command-line navigation.
 - Learn digital safety practices.
+- Understand the CIA Triad.
+- Learn authentication and authorization.
 
-## Tools
+## Tools and Technologies
+- Windows Operating System
 - Windows Command Prompt
 - Python
 - GitHub
 
-## Project Log
+## Week 1 Project Log
 
-### Day 1
-Created the GitHub repository and project log.
+### Day 1 – Repository Setup
+- Created a GitHub repository.
+- Created the cybersecurity project log.
+- Prepared the README for tracking weekly progress.
 
 ### Day 2 – Introduction to Cybersecurity
+- Learned the meaning and importance of cybersecurity.
+- Studied Confidentiality, Integrity and Availability (CIA Triad).
+- Understood authentication and authorization.
+- Learned the importance of protecting personal and organizational data.
 
-Learned the fundamentals of cybersecurity, including:
+### Day 3 – Operating System Basics
+- Learned what an operating system is.
+- Understood the basic functions of an operating system.
+- Explored Windows operating system features.
+- Learned about hardware and software.
+- Understood the role of files, processes and memory management.
 
-- Meaning and importance of cybersecurity.
-- Confidentiality, Integrity and Availability (CIA Triad).
-- Authentication and authorization.
-- Importance of protecting personal and organizational data.
+### Day 4 – Files and Directories
+- Learned the difference between files and folders.
+- Understood file extensions and file types.
+- Explored directory structures in Windows.
+- Learned how to organize files and folders.
+- Understood the importance of safe file handling.
 
-**Learning Outcome:** Understood the basic principles of cybersecurity and information protection.
-
-
-### Day 3
-To be updated.
-
-### Day 4
-To be updated.
-
-### Day 5
-To be updated.
+### Day 5 – Command-Line Basics
+- Learned the purpose of Command Prompt.
+- Practised basic directory navigation.
+- Understood commands such as `dir`, `cd` and `cls`.
+- Learned how to check the current working directory using `cd`.
+- Practised navigating folders in a safe local environment.
 
 ## Baseline Results
 To be updated after completing the baseline assessment.
 
+## Learning Outcomes
+- Understood the fundamentals of cybersecurity.
+- Learned the importance of information security.
+- Understood the CIA Triad.
+- Gained basic knowledge of operating systems.
+- Understood files, directories and file extensions.
+- Learned basic Windows command-line navigation.
+
+## Challenges Faced
+To be updated based on practical learning activities.
+
+## Next Week Plan
+- Continue learning cybersecurity fundamentals.
+- Practise basic command-line operations.
+- Explore safe cybersecurity learning environments.
+- Improve understanding of digital safety.
+- Update the project log with learning progress.
+
 ## Evidence
-Screenshots and learning notes will be added here.
+The following evidence will be added:
+1. GitHub repository screenshot.
+2. Cybersecurity learning notes.
+3. Operating system learning notes.
+4. Files and directories practice screenshots.
+5. Command-line practice screenshots.
+6. Baseline assessment evidence.
+
+## Progress Status
+Week 1 learning notes drafted.
+
 
