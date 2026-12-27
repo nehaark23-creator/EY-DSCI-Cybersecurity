@@ -59,7 +59,45 @@ Create a cybersecurity project log, understand fundamental cybersecurity concept
 - Practised navigating folders in a safe local environment.
 
 ## Baseline Results
-To be updated after completing the baseline assessment.
+
+### Environment
+- Windows Command Prompt – Verified
+- Windows Operating System – Verified
+- GitHub Repository – Created
+
+### Practical Tasks
+| Task | Status |
+|---|---|
+| Cybersecurity Fundamentals | Studied |
+| CIA Triad | Studied |
+| Operating System Basics | Studied |
+| Files and Directories | Studied |
+| Command-Line Basics | Practised |
+| `whoami` command | Executed |
+| `ver` command | Executed |
+| `dir` command | Executed |
+
+### Baseline Assessment
+- Cybersecurity fundamentals: Introduced
+- Operating system basics: Studied
+- Command-line basics: Practised
+- Official assessment score: Not yet recorded
+
+### Learning Outcomes
+- Understood basic cybersecurity principles.
+- Learned Windows command-line navigation.
+- Practised identifying the current user and Windows version.
+- Learned how to list files and directories.
+
+### Evidence
+1. GitHub project log screenshot.
+2. CMD `whoami` output.
+3. CMD `ver` output.
+4. CMD `dir` output.
+
+### Progress Status
+Week 1 practical activities completed. Official baseline assessment score is pending.
+
 
 ## Learning Outcomes
 - Understood the fundamentals of cybersecurity.
