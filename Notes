@@ -1,0 +1,138 @@
+# CYBERSECURITY – WEEK 1 LEARNING NOTES
+
+## 1. Introduction to Cybersecurity
+
+Cybersecurity is the practice of protecting computers, networks, applications and data from unauthorized access, attacks and damage.
+
+### Importance of Cybersecurity
+- Protects personal and organizational information.
+- Prevents unauthorized access.
+- Maintains data privacy.
+- Protects computer systems and networks.
+- Helps ensure secure digital communication.
+
+## 2. CIA Triad
+
+The CIA Triad is a fundamental information security model consisting of three principles.
+
+### A. Confidentiality
+Confidentiality ensures that information is accessible only to authorized individuals.
+
+**Example:** Using passwords to protect personal files.
+
+### B. Integrity
+Integrity ensures that information remains accurate and is not modified without authorization.
+
+**Example:** Preventing unauthorized changes to stored records.
+
+### C. Availability
+Availability ensures that information and services are accessible when required.
+
+**Example:** Maintaining reliable backups and system availability.
+
+## 3. Authentication and Authorization
+
+### Authentication
+Authentication is the process of verifying the identity of a user.
+
+**Examples:**
+- Password verification
+- OTP verification
+- Biometric verification
+
+### Authorization
+Authorization determines what resources or operations an authenticated user is permitted to access.
+
+**Example:** An ordinary user may view a file but may not have permission to modify it.
+
+### Difference Between Authentication and Authorization
+
+| Authentication | Authorization |
+|---|---|
+| Verifies user identity | Determines access permissions |
+| Happens first | Follows authentication |
+| Example: Password | Example: File access permission |
+
+## 4. Operating System Fundamentals
+
+An Operating System (OS) is system software that manages computer hardware and software resources and provides an interface between users and the computer.
+
+### Main Functions of an Operating System
+1. Process Management
+2. Memory Management
+3. File Management
+4. Device Management
+5. User Interface Management
+6. Security and Access Control
+
+### Examples of Operating Systems
+- Windows
+- Linux
+- macOS
+- Android
+
+## 5. Files and Directories
+
+### File
+A file is a collection of data stored with a specific name and format.
+
+**Examples:**
+- `document.txt`
+- `image.png`
+- `program.py`
+- `report.pdf`
+
+### Directory
+A directory is a location used to organize and store files and other directories.
+
+### Common File Extensions
+
+| Extension | File Type |
+|---|---|
+| .txt | Text file |
+| .pdf | PDF document |
+| .py | Python file |
+| .jpg | Image file |
+| .docx | Word document |
+| .csv | Comma-separated values |
+
+## 6. Windows Command Prompt Basics
+
+Command Prompt is a command-line interface in Windows that allows users to interact with the operating system using commands.
+
+### Commands Practised
+
+**1. whoami**
+
+Displays the username of the currently logged-in user.
+
+**2. ver**
+
+Displays the Windows operating system version.
+
+**3. dir**
+
+Displays the list of files and directories in the current directory.
+
+**4. cd**
+
+Changes the current working directory.
+
+**5. cls**
+
+Clears the Command Prompt screen.
+
+## 7. Key Learnings – Week 1
+
+- Understood the fundamentals of cybersecurity.
+- Learned the three principles of the CIA Triad.
+- Understood the difference between authentication and authorization.
+- Learned basic operating system concepts.
+- Understood files, directories and file extensions.
+- Practised basic Windows Command Prompt commands.
+- Developed awareness of information security and system management.
+
+## 8. Learning Outcome
+
+This week's learning provided a foundation in cybersecurity concepts, operating system fundamentals and basic command-line operations. These concepts will help in understanding networking and practical cybersecurity topics in the upcoming weeks.
+
