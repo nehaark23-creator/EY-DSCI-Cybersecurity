@@ -26,8 +26,17 @@ Create a project log and record baseline results.
 ### Day 1
 Created the GitHub repository and project log.
 
-### Day 2
-To be updated.
+### Day 2 – Introduction to Cybersecurity
+
+Learned the fundamentals of cybersecurity, including:
+
+- Meaning and importance of cybersecurity.
+- Confidentiality, Integrity and Availability (CIA Triad).
+- Authentication and authorization.
+- Importance of protecting personal and organizational data.
+
+**Learning Outcome:** Understood the basic principles of cybersecurity and information protection.
+
 
 ### Day 3
 To be updated.
